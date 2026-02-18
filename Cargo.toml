@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pm_ws",
+    "crates/orderbook",
+    "crates/recorder",
+    "crates/replay",
+    "crates/app",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1.0"
+thiserror = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.36", features = ["macros", "rt-multi-thread", "time", "sync", "signal", "fs"] }
+tokio-tungstenite = { version = "0.23", default-features = false, features = ["connect", "rustls-tls-native-roots"] }
+futures-util = "0.3"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+clap = { version = "4.5", features = ["derive", "env"] }
+config = "0.14"
+dotenvy = "0.15"
+rust_decimal = { version = "1.35", features = ["serde-with-str"] }
+url = "2.5"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }

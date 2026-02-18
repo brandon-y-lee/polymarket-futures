@@ -1,0 +1,17 @@
+[package]
+name = "replay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+orderbook = { path = "../orderbook" }
+recorder = { path = "../recorder" }
+rust_decimal.workspace = true
+pm_ws = { path = "../pm_ws" }
+
+[dev-dependencies]
+tempfile = "3"
