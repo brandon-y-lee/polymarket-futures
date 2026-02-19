@@ -12,6 +12,7 @@ orderbook = { path = "../orderbook" }
 recorder = { path = "../recorder" }
 rust_decimal.workspace = true
 pm_ws = { path = "../pm_ws" }
+refdata = { path = "../refdata" }
 
 [dev-dependencies]
 tempfile = "3"

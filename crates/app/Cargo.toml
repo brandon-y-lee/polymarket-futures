@@ -20,7 +20,10 @@ tracing.workspace = true
 tracing-subscriber.workspace = true
 rust_decimal.workspace = true
 pm_ws = { path = "../pm_ws" }
+rtds_ws = { path = "../rtds_ws" }
+coinbase_ws = { path = "../coinbase_ws" }
 orderbook = { path = "../orderbook" }
+refdata = { path = "../refdata" }
 recorder = { path = "../recorder" }
 replay = { path = "../replay" }
 reqwest.workspace = true

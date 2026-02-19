@@ -1,0 +1,10 @@
+{"event":"coinbase_connected","seq":1,"ts_recv_ms":1700000000050,"url":"wss://ws-feed.exchange.coinbase.com"}
+{"event":"coinbase_message_raw","seq":2,"ts_recv_ms":1700000000150,"text_json":"{\"type\":\"ticker\",\"product_id\":\"ETH-USD\",\"price\":\"3000.0\",\"time\":\"2023-11-14T22:13:20.050Z\"}"}
+{"event":"ref_price_tick","seq":3,"ts_recv_ms":1700000000150,"source":"coinbase_ws_feed","symbol":"ETH-USD","payload_ts_ms":1700000000050,"value":3000.0}
+{"event":"ref_latency","seq":4,"ts_recv_ms":1700000000150,"source":"coinbase_ws_feed","symbol":"ETH-USD","source_delay_ms":100}
+{"event":"ref_features","seq":5,"ts_recv_ms":1700000000150,"source":"coinbase_ws_feed","symbol":"ETH-USD","ret_1s":null,"ret_5s":null,"ewma_ret":null,"rv_10s":null}
+{"event":"coinbase_message_raw","seq":6,"ts_recv_ms":1700000003300,"text_json":"{\"type\":\"ticker\",\"product_id\":\"ETH-USD\",\"price\":\"3000.0\",\"time\":\"2023-11-14T22:13:23.200Z\"}"}
+{"event":"ref_price_tick","seq":7,"ts_recv_ms":1700000003300,"source":"coinbase_ws_feed","symbol":"ETH-USD","payload_ts_ms":1700000003200,"value":3000.0}
+{"event":"ref_latency","seq":8,"ts_recv_ms":1700000003300,"source":"coinbase_ws_feed","symbol":"ETH-USD","source_delay_ms":100}
+{"event":"ref_features","seq":9,"ts_recv_ms":1700000003300,"source":"coinbase_ws_feed","symbol":"ETH-USD","ret_1s":0.0,"ret_5s":null,"ewma_ret":0.0,"rv_10s":0.0}
+{"event":"coinbase_disconnected","seq":10,"ts_recv_ms":1700000004000,"reason":"fixture-end"}

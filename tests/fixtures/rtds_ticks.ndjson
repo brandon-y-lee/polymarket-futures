@@ -1,0 +1,10 @@
+{"event":"rtds_connected","seq":1,"ts_recv_ms":1700000000000,"url":"wss://ws-live-data.polymarket.com"}
+{"event":"rtds_message_raw","seq":2,"ts_recv_ms":1700000000100,"text_json":"{\"topic\":\"crypto_prices\",\"type\":\"update\",\"payload\":{\"symbol\":\"ethusdt\",\"timestamp\":1700000000000,\"value\":3000}}"}
+{"event":"ref_price_tick","seq":3,"ts_recv_ms":1700000000100,"source":"rtds_binance","symbol":"ethusdt","payload_ts_ms":1700000000000,"value":3000.0}
+{"event":"ref_latency","seq":4,"ts_recv_ms":1700000000100,"source":"rtds_binance","symbol":"ethusdt","source_delay_ms":100}
+{"event":"ref_features","seq":5,"ts_recv_ms":1700000000100,"source":"rtds_binance","symbol":"ethusdt","ret_1s":null,"ret_5s":null,"ewma_ret":null,"rv_10s":null}
+{"event":"rtds_message_raw","seq":6,"ts_recv_ms":1700000002200,"text_json":"{\"topic\":\"crypto_prices\",\"type\":\"update\",\"payload\":{\"symbol\":\"ethusdt\",\"timestamp\":1700000002100,\"value\":3000}}"}
+{"event":"ref_price_tick","seq":7,"ts_recv_ms":1700000002200,"source":"rtds_binance","symbol":"ethusdt","payload_ts_ms":1700000002100,"value":3000.0}
+{"event":"ref_latency","seq":8,"ts_recv_ms":1700000002200,"source":"rtds_binance","symbol":"ethusdt","source_delay_ms":100}
+{"event":"ref_features","seq":9,"ts_recv_ms":1700000002200,"source":"rtds_binance","symbol":"ethusdt","ret_1s":0.0,"ret_5s":null,"ewma_ret":0.0,"rv_10s":0.0}
+{"event":"rtds_disconnected","seq":10,"ts_recv_ms":1700000003000,"reason":"fixture-end"}

@@ -2,7 +2,10 @@
 resolver = "2"
 members = [
     "crates/pm_ws",
+    "crates/rtds_ws",
+    "crates/coinbase_ws",
     "crates/orderbook",
+    "crates/refdata",
     "crates/recorder",
     "crates/replay",
     "crates/app",
@@ -29,3 +32,4 @@ dotenvy = "0.15"
 rust_decimal = { version = "1.35", features = ["serde-with-str"] }
 url = "2.5"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+time = { version = "0.3", features = ["parsing", "formatting"] }
